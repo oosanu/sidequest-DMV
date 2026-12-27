@@ -1,6 +1,7 @@
 # sidequest-DMV
 
-An AI tool that matches DMV residents with local community groups and events, built with Claude, ChatGPT, and Python.
+An AI tool that matches DMV residents with local community groups and events, built with Claude, ChatGPT, and Python. 
+Folder: https://drive.google.com/drive/folders/1fzmLRZwnskvkHulbvmZNZNAaDXyNu-Yh?usp=sharing 
 
 ## Why
 Discovering local communities in the DMV is a matching problem, not just a search problem.
