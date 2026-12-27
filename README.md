@@ -8,9 +8,7 @@ Discovering local communities in the DMV is a matching problem, not just a searc
 People need more than a list of clubs. They need to find groups that align with their interests, schedules, budgets, locations, and social preferences. Yet information about communities across the DMV is scattered across platforms, making it difficult to identify the right fit. **sidequest-DMV** helps people discover local communities through personalized, AI-powered recommendations.
 
 ## Status
-- [] In planning (December 2026): building the project plan.
 Recruiting people to interview.
-Building tool
 
 ## How it will work
 1. **Curated community database:** 30–50 real clubs and groups across DC, Northern Virginia, and Maryland, each recorded with interests, location, meeting frequency, cost, audience, activity level, and joining requirements.
@@ -23,7 +21,7 @@ Building tool
 - In the product, Claude ranks and explains matches. Facts like dates, prices, and registration links come from verified sources, not from the model's guesses.
 
 ## Next steps
-- [ ] Finish the project plan
+- [x] Finish the project plan
 - [ ] Recruit and interview DMV residents
 - [ ] Curate the first 30–50 groups
 - [ ] Build the first matching prototype
