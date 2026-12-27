@@ -21,7 +21,7 @@ Recruiting people to interview.
 - In the product, Claude ranks and explains matches. Facts like dates, prices, and registration links come from verified sources, not from the model's guesses.
 
 ## Next steps
-- [x] Finish the project plan
+- [x] ~~Finish the project plan~~
 - [ ] Recruit and interview DMV residents
 - [ ] Curate the first 30–50 groups
 - [ ] Build the first matching prototype
